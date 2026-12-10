@@ -589,7 +589,7 @@
         <a href="./en/lp.html">English</a>
       </nav>
     </div>
-    <p class="copy">© 2026 Tomoe Tsubota</p>
+    <p class="copy">© 2026 MELLOWY</p>
   </div>
 </footer>
 
@@ -607,6 +607,16 @@
       });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
     targets.forEach(function (t) { io.observe(t); });
+  })();
+</script>
+<script>
+  // 広告から来た人を App Store のキャンペーン別に数えるため、?ct=〇〇 があれば App Store へのリンクに引き継ぐ
+  (function () {
+    var m = location.search.match(/[?&]ct=([A-Za-z0-9_]{1,30})(?:&|$)/);
+    if (!m) return;
+    var url = 'https://apps.apple.com/app/apple-store/id6797730716?pt=129261102&ct=' + m[1] + '&mt=8';
+    var links = document.querySelectorAll('a[href^="https://apps.apple.com/"]');
+    for (var i = 0; i < links.length; i++) links[i].href = url;
   })();
 </script>
 </body>
