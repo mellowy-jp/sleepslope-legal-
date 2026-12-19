@@ -13,9 +13,42 @@
 <h2 id="about-title"><span>Sleep Slopeって</span><span>どんなアプリ？</span></h2>
 <p>Sleep Slopeは、開始と終わりの時間を決めると、<br><strong>終了まで同じ間隔でお知らせします。</strong></p>
 <p>例えば、赤ちゃんのミルクの時間、<wbr>水分を摂る時間、服薬の時間など、<br><strong>1日に何度も行う予定を<wbr>お知らせするのに便利</strong>です。</p>
+<div class="kinds" aria-labelledby="kinds-title">
+<h3 id="kinds-title">アラームの種類は2つ</h3>
+<p class="kinds-lead"><span class="nw">種類によって、決めることと</span><span class="nw">止めたあとの動きが違います。</span><br><strong>ミルクには「その他」</strong>を選んでください。</p>
+<div class="kind-cards">
+<article class="kind other">
+<span class="tag">ミルクはこちら</span>
+<h4>その他</h4>
+<p class="what">1日に何度も、同じ間隔でお知らせ</p>
+<dl><dt>決めること</dt><dd>開始と終了の時刻、間隔</dd></dl>
+<div class="line six" role="img" aria-label="6時から21時まで3時間ごとに6回鳴る">
+<div><small>開始</small><span>6:00</span></div><div><small></small><span>9:00</span></div><div><small></small><span>12:00</span></div><div><small></small><span>15:00</span></div><div><small></small><span>18:00</span></div><div><small>終了</small><span>21:00</span></div>
+</div>
+<p class="after"><span class="nw">1回止めても、</span><b class="nw">次の回はいつもどおり鳴ります。</b></p>
+</article>
+<article class="kind wake">
+<h4>起床</h4>
+<p class="what">朝、起きるまでのあいだに鳴らす</p>
+<dl><dt>決めること</dt><dd>理想と限界の時刻、鳴る回数</dd></dl>
+<div class="line five" role="img" aria-label="6時20分から7時まで5回。6時40分に起きたを押すと、6時50分と7時は鳴らない">
+<div><small>理想</small><span>6:20</span></div><div><small></small><span>6:30</span></div><div class="hit"><small>起きた</small><span>6:40</span></div><div class="off"><small></small><span><s>6:50</s></span></div><div class="off"><small>限界</small><span><s>7:00</s></span></div>
+</div>
+<p class="after"><span class="nw">「起きた」を押すと、</span><b class="nw">その日の残りは止まります。</b></p>
+</article>
+</div>
+<figure class="pick">
+<div class="kind-row" role="img" aria-label="アラームを作る画面の種類の行で、その他を選んでいる">
+<span class="row-label">種類</span>
+<span class="opt"><i></i>起床</span>
+<span class="opt on"><i></i>その他</span>
+</div>
+<figcaption><span class="nw">アラームを作る画面の</span><span class="nw">「種類」で選びます。</span><br><span class="nw">はじめは「起床」になっているので、</span><strong class="nw">「その他」に切り替えてください。</strong></figcaption>
+</figure>
+</div>
 </section>
 <section id="how"><div class="label"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 8v5l3 2M3 6l4-4m10 0 4 4M7 20l-2 2m12-2 2 2"/></svg>使い方</div>
-<h2>設定は、<em>たったの3つ。</em></h2><p>「その他」を選ぶと、開始・終了の時刻と<br>鳴らす間隔を自由に設定できます。</p>
+<h2>設定は、<em>たったの3つ。</em></h2><p><span class="nw">アラームの種類を「その他」にすると、</span><span class="nw">開始・終了の時刻と</span><br><span class="nw">鳴らす間隔を自由に設定できます。</span></p>
 <video width="896" height="1120" src="alarm-demo.mp4" poster="alarm-demo.jpg" muted loop playsinline preload="metadata" aria-label="アラームの開始を6時、終了を21時、間隔を3時間に設定して保存する操作イメージ"></video>
 <p class="example"><strong>動画の設定例</strong>6:00〜21:00 ／ 3時間ごとに計6回</p>
 <button id="play">再生</button><button id="replay">最初から見る</button></section>

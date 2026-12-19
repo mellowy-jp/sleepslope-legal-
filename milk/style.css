@@ -229,3 +229,61 @@ h1{font-size:min(9.6vw,51px)}
 .badge img{display:block;height:56px;width:auto}
 .badge:hover{opacity:.82}
 .end .download .badge{justify-self:center}
+
+/* 起床とその他の違い（12/19） */
+.kinds{margin-top:52px;padding-top:44px;border-top:1px solid #d6dfd8}
+.kinds h3{font-size:clamp(22px,2.2vw,30px);letter-spacing:.04em;margin:0}
+#about .kinds-lead{font-size:16px;margin:12px 0 0;text-wrap:balance}
+.kind-cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px;text-align:left}
+.kind{position:relative;background:white;border:1px solid #d6e2dc;border-radius:22px;padding:26px 24px 22px}
+.kind.other{border:2px solid #22a077;box-shadow:0 10px 28px #10382e14}
+.kind .tag{position:absolute;top:-14px;left:22px;background:#18765a;color:white;font-size:12px;font-weight:700;letter-spacing:.06em;border-radius:20px;padding:4px 13px}
+.kind h4{font-size:24px;margin:0;letter-spacing:.06em}
+.kind.other h4{color:#117659}
+.kind.wake h4{color:#3d544b}
+#about .kind .what{font-size:14px;line-height:1.6;margin:6px 0 0;color:#465e55}
+.kind dl{display:flex;gap:10px;align-items:baseline;margin:14px 0 0;font-size:14px}
+.kind dt{flex:none;font-size:12px;font-weight:700;color:#27795f;background:#e6f4ed;border-radius:6px;padding:2px 8px}
+.kind dd{margin:0;font-weight:700;color:#14392f}
+.line{display:grid;position:relative;margin:20px 0 4px;text-align:center;font-variant-numeric:tabular-nums}
+.line.six{grid-template-columns:repeat(6,1fr)}
+.line.five{grid-template-columns:repeat(5,1fr)}
+.line:before{content:"";position:absolute;top:31px;height:2px;background:#228160}
+.line.six:before{left:8.3%;right:8.3%}
+.line.five:before{left:10%;right:10%;background:linear-gradient(90deg,#228160 50%,#bfcfc9 50%)}
+.line div{position:relative;font-weight:700;font-size:13px}
+.line small{display:block;font-size:11px;height:22px;line-height:22px;color:#27795f;white-space:nowrap}
+.line small:after{content:"";position:absolute;top:27px;left:calc(50% - 5px);width:10px;height:10px;border-radius:100%;background:#228160;box-shadow:0 0 0 3px white}
+.line span{display:block;margin-top:22px}
+.line .hit small{background:#146248;color:white;border-radius:20px;width:fit-content;padding:0 7px;margin:auto}
+.line .hit small:after{background:#146248;box-shadow:0 0 0 4px #9aeccf}
+.line .off{color:#7b8f88}
+.line .off small:after{background:#afc2ba}
+.line s{text-decoration-thickness:2px}
+#about .kind .after{font-size:14px;line-height:1.7;margin:14px 0 0;color:#465e55}
+.kind .after b{color:#14392f}
+.kind.other .after b{color:#117659}
+.pick{margin:34px auto 0;max-width:470px}
+.kind-row{display:flex;align-items:center;gap:22px;background:#1b1c20;color:white;border-radius:18px;padding:18px 22px;box-shadow:0 12px 30px #10382e26;font-size:16px}
+.kind-row .row-label{margin-right:auto;color:#d9dcdf;font-size:15px}
+.kind-row .opt{display:flex;align-items:center;gap:9px;color:#c7cbcf}
+.kind-row i{width:20px;height:20px;border-radius:100%;border:2px solid #8e959b;flex:none}
+.kind-row .on{color:white;font-weight:700}
+.kind-row .on i{border-color:#4fe3ab;background:radial-gradient(#4fe3ab 0 4px,transparent 5px);box-shadow:0 0 0 7px #4fe3ab33}
+.pick figcaption{font-size:14px;line-height:1.8;margin-top:14px;color:#465e55}
+
+@media(max-width:740px){.kinds{margin-top:40px;padding-top:34px}
+#about .kinds-lead{font-size:14px;text-align:center}
+#about .kinds-lead br{display:initial}
+.kind-cards{grid-template-columns:1fr;gap:26px}
+.kind.wake{order:2}
+.kind{padding:24px 18px 20px}
+.line div{font-size:12px}
+.line small{font-size:10px}
+.pick figcaption{font-size:13px}
+.pick figcaption br{display:none}
+}
+.nw{display:inline-block}
+@media(max-width:740px){.pick figcaption br{display:initial}
+#how>p br{display:none}
+}
