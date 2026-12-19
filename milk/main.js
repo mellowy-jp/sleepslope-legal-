@@ -1,6 +1,5 @@
 const $=s=>document.querySelector(s);
 $('footer').before($('.download').cloneNode(true));
-document.querySelectorAll('.qr').forEach(b=>b.onclick=()=>$('dialog').showModal());
 const video=$('video'),play=$('#play');
 let auto=!matchMedia('(prefers-reduced-motion: reduce)').matches;
 function start(){video.muted=true;video.play().catch(()=>{play.textContent='再生'})}
